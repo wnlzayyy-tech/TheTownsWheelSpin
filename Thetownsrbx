@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>The Towns NYC RBX</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>The Towns NYC RBX</h1>
+    <p>Roblox Roleplay Experience</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#features">Features</a>
+    <a href="#rules">Rules</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about" class="card">
+    <h2>About</h2>
+    <p>
+      The Towns NYC RBX is a realistic Roblox roleplay experience inspired by
+      New York City life. Explore, roleplay, and build your story in a detailed
+      urban environment.
+    </p>
+  </section>
+
+  <section id="features" class="card">
+    <h2>Features</h2>
+    <ul>
+      <li>Realistic NYC-style map</li>
+      <li>Active roleplay community</li>
+      <li>Custom systems and mechanics</li>
+      <li>Frequent updates</li>
+    </ul>
+  </section>
+
+  <section id="rules" class="card">
+    <h2>Rules</h2>
+    <ul>
+      <li>No random killing (RDM)</li>
+      <li>Respect all players</li>
+      <li>Stay in character</li>
+      <li>No exploiting or cheating</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="card">
+    <h2>Contact</h2>
+    <p>
+      Join our community or reach out through Discord.
+    </p>
+    <p><strong>Discord:</strong> Coming Soon</p>
+  </section>
+
+  <footer>
+    <p>© 2026 The Towns NYC RBX</p>
+  </footer>
+
+</body>
+</html>
